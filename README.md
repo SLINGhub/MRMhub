@@ -81,7 +81,7 @@ The core of MRMhub, including its data model, processing pipeline, algorithms, Q
 
 ## Citation
 
-Burla B., Teo G. *et al.* (2026). MRMhub: a scalable data-processing framework for large-scale targeted metabolomics. *Nature Metabolism*. [doi:10.1038/s42255-026-01629-2](https://doi.org/10.1038/s42255-026-01629-2)
+Burla B. *et al.* (2026). MRMhub: a scalable data-processing framework for large-scale targeted metabolomics. *Nature Metabolism*. [doi:10.1038/s42255-026-01629-2](https://doi.org/10.1038/s42255-026-01629-2)
 
 The analyses in the paper used MRMhub [v0.9.9](https://github.com/SLINGhub/MRMhub/releases/tag/v0.9.9).
 
