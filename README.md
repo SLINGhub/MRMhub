@@ -70,7 +70,7 @@ save_report_xlsx(mexp, path = "results.xlsx")
 ## Authors & Contact
 
 - **Bo Burla** - [bo.burla@nus.edu.sg](mailto:bo.burla@nus.edu.sg) [<img src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" alt="ORCID iD" width="14" height="14">](https://orcid.org/0000-0002-5918-3249)
-- **Guo Shou Teo** - [guoshou@nus.edu.sg](mailto:guoshou@nus.edu.sg) [<img src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" alt="ORCID iD" width="14" height="14">](https://orcid.org/0000-0003-3891-1494)
+
 - **Hyungwon Choi** - [hyung_won_choi@nus.edu.sg](mailto:hyung_won_choi@nus.edu.sg) [<img src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" alt="ORCID iD" width="14" height="14">](https://orcid.org/0000-0002-6687-3088)
 
 ## Contributing
