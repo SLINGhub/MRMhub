@@ -2,7 +2,7 @@
 
 **INTEGRATOR** is the raw-data processing module of [MRMhub](https://github.com/SLINGhub/MRMhub):
 automated peak detection, picking, and integration for targeted MRM mass-spectrometry data. It is a
-stand-alone executable and does **not** depend on the `mrmhub` R package. It reads a `param.txt` and
+stand-alone executable that automatically generates peak integration draft results. It reads a `param.txt` and
 input files from its own folder and writes `long.csv` / `quant_raw.csv`, which the QUANT R package
 ingests via `mrmhub::import_data_mrmhub()`. A companion viewer, **MRMhub-viz**, reviews the results.
 
